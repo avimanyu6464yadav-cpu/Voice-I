@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Voice Control</string>
+    <string name="accessibility_description">Allows voice commands to navigate, tap, open apps, and control the phone.</string>
+</resources>
